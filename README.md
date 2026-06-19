@@ -72,8 +72,8 @@ source("timeseriesgldproject.R")
 
 ```
 .
-├── timeseriesgldproject.R    # full analysis script
-└── README.md
+├── README.md
+└── timeseriesgldproject.R    # full analysis script
 ```
 
 ---
